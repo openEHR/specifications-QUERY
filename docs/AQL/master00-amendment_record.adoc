@@ -7,7 +7,7 @@
 4+^h|*Release 1.2.0 (unreleased)*
 
 |[[latest_issue]]1.2.0
-|An archetype predicate matches data committed under any identifier in the equivalence class of the archetype it names, as declared by ADL 2 `path_equivalent_to` sections (<<Path-equivalent archetypes>>).
+|An archetype predicate matches data committed under any identifier in the equivalence class of the archetype it names, as declared by ADL 2 `path_equivalent_to` sections (<<Path-equivalent archetypes>>). ({spec_tickets}/SPECPR-547[SPECPR-547^])
 |I McNicoll
 |[[latest_issue_date]]23 Nov 2026
 
